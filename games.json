@@ -1,0 +1,61 @@
+{
+ "who": "p1",
+ "games": [
+  {
+   "id": "01-last-bullet",
+   "number": 1,
+   "title": "Остання куля",
+   "tagline": "Дочекайся дзвону і стріляй першим",
+   "url": "https://myziura.github.io/igry-p1/01-last-bullet/",
+   "cover": "https://myziura.github.io/igry-p1/01-last-bullet/cover.jpg",
+   "trailer": "https://myziura.github.io/igry-p1/01-last-bullet/trailer.mp4",
+   "trailerPoster": "https://myziura.github.io/igry-p1/01-last-bullet/trailer.jpg",
+   "players": "2",
+   "minutes": 10,
+   "platform": "pc",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "02-ice-fishing",
+   "number": 2,
+   "title": "Зимова риболовля",
+   "tagline": "Двоє, лунка й затоплене село під кригою",
+   "url": "https://myziura.github.io/igry-p1/02-ice-fishing/",
+   "cover": "https://myziura.github.io/igry-p1/02-ice-fishing/cover.jpg",
+   "trailer": null,
+   "trailerPoster": null,
+   "players": "2",
+   "minutes": 25,
+   "platform": "pc",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "06-sniper",
+   "number": 6,
+   "title": "Снайпер і натовп",
+   "tagline": "Порцелянове місто, один шпигун і один постріл",
+   "url": "https://myziura.github.io/igry-p1/06-sniper/",
+   "cover": "https://myziura.github.io/igry-p1/06-sniper/cover.jpg",
+   "trailer": null,
+   "trailerPoster": null,
+   "players": "2",
+   "minutes": 20,
+   "platform": "pc",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "13-roach-race",
+   "number": 13,
+   "title": "Тарганячі перегони",
+   "tagline": "Погріб, ставки й найшвидші лапки району",
+   "url": "https://myziura.github.io/igry-p1/13-roach-race/",
+   "cover": "https://myziura.github.io/igry-p1/13-roach-race/cover.jpg",
+   "trailer": "https://myziura.github.io/igry-p1/13-roach-race/trailer.mp4",
+   "trailerPoster": "https://myziura.github.io/igry-p1/13-roach-race/trailer.jpg",
+   "players": "2",
+   "minutes": 25,
+   "platform": "pc",
+   "updated": "2026-12-23"
+  }
+ ]
+}
